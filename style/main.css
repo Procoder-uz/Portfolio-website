@@ -1,0 +1,525 @@
+canvas {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+/* <----------- Hero ------------------------> */
+
+.hero-inner {
+  padding: 0 0 100px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+
+h1 {
+  display: flex;
+  justify-content: center;
+}
+
+h1 , .hero-tag {
+  color: #fff; 
+  font-size: 100px;
+}
+
+.text {
+  padding: 50px 0;
+  text-align: center;
+}
+
+.hero-info {
+  color: #8b64ff;
+}
+
+
+/*  Hero btn --------------------------------------------> */
+
+.hero-btn {
+  width: 200px;
+  font-family: inherit;
+  font-size: 20px;
+  /* background: #00c10d; */
+  background: #562BD5;
+  color: white;
+  margin: 100px 0;
+  padding: 15px 10px;
+  padding-left: 1em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.2s;
+  cursor: pointer;
+  margin-inline: auto;
+}
+
+.hero-btn span {
+  display: block;
+  margin-left: 0.3em;
+  transition: all 0.3s ease-in-out;
+}
+
+.hero-btn svg {
+  display: block;
+  transform-origin: center center;
+  transition: transform 0.3s ease-in-out;
+}
+
+.hero-btn:hover {
+  /* background-color: #00c10d;
+  box-shadow: 0 0 10px #00c10d,
+  0 0 20px #00c10d,
+  0 0 50px #00c10d; */
+
+  background-color: #562BD5;
+  box-shadow: 0 0 10px #562BD5,
+  0 0 20px #562BD5,
+  0 0 50px #562BD5;
+}
+
+.hero-btn:hover .svg-wrapper {
+  animation: fly-1 0.6s ease-in-out infinite alternate;
+}
+
+.hero-btn:hover svg {
+  transform: translateX(1.5em) rotate(45deg) scale(1.1);
+}
+
+.hero-btn:hover span {
+  transform: translateX(6em);
+}
+
+.hero-btn:active {
+  transform: scale(0.95);
+}
+
+@keyframes fly-1 {
+  from {
+    transform: translateY(0.1em);
+  }
+
+  to {
+    transform: translateY(-0.1em);
+  }
+}
+
+
+
+
+
+
+
+/* --------------------------- tech --------------------------- */
+
+
+.tech {
+  box-shadow: inset 0px 30px 20px #222222;
+  background-color: #2b2930;
+}
+
+.tech-box {
+  display: flex;
+  padding: 50px 0;  
+  /* flex-wrap: wrap; */
+}
+
+.tech-boxes {
+  display: flex;
+  margin: 10px 0;
+  justify-content:  space-around;
+}
+
+.tech-card {
+  width: 30%;
+  background-color: #4d4c4c40;
+  border-radius: 10px;
+  border: 1px solid #ffffff2e;
+  /* box-shadow: 0 0 10px #232323; */
+  padding: 10px;
+  margin: 0 1%;
+}
+
+.tech-card-img {
+  display: block;
+  width: 70%;
+  margin-inline: auto ;
+}
+
+
+.tech-card-img {
+  filter: drop-shadow(0 0 15px var(--clr)) drop-shadow(0 0 25px var(--clr));
+}
+
+.tech-card-title {
+  color: #fff;
+  text-align: center;
+  font-size: 100%;
+}
+
+
+
+.static-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1% 0;
+}
+
+
+.static-progress {
+  width: 100%;
+  height: 5%;
+  background-color: #1e1e1e43;
+  border-radius: 10px;
+  box-shadow: inset 0 0 15px #222222;
+}
+
+.static-progress-content {
+  padding: 0 1%;
+  color: #fff;
+  width: var(--radio);
+  height: 100%;
+  font-size: 100%;
+  background-color: var(--clr);
+  border-radius: 10px;
+  box-shadow:0 0 10px var(--clr);
+}
+
+/* -------------------------------------- About ------------------------- */
+
+.about {
+  background-color: #33303c;
+  box-shadow: inset 0 20px 15px #2b2930;
+}
+
+/* .about-info {
+  color: #9d7cff !important;
+  max-width: 500px;
+}
+
+.about-console-container span span {
+  display: inline-block;
+  width: 80px;
+  font-weight: bold;
+} */
+
+.about-card {
+  margin: 50px 0;
+  width: 70%;
+  height: 450px;
+  background-image: url(../img/black-background-background-design-design-element-free-photo.jpeg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 20px;
+  margin-inline: auto;
+  overflow: hidden;
+  position: relative;
+  border: 3px solid #515050;
+}
+
+.about-card-title {
+  color: #363636;
+  background-image: linear-gradient(#2222,#000);
+  /* background-clip: text; */
+  text-align: center;
+}
+
+.about-card-inner {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.about-card-img {
+  width: 35%;
+  height: 35%;
+  border-radius: 10px;
+  border: 1px solid #ffffff;
+}
+
+.about-card-info {
+  color: #989898;
+  word-spacing: 10px;
+  padding: 5% 0;
+}
+
+.about-card-info span {
+  color: #efefef;
+}
+
+
+/* ----------------------------------------- Contact us ------------------------------------- */
+
+.contact {
+  box-shadow: inset 0px 30px 20px #33303c;
+  background-color: #2b2930;
+}
+
+.contact-inner {
+  position: relative;
+}
+
+
+.contact-boxes {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.contact-box-card {
+  width: 300px;
+  height: 500px;
+  padding: 20px;
+  margin: 2%;
+  /* background-color: #212121;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #1a1a1a; */
+
+  background: rgba(255,255,255,0.05);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+  z-index: 1000;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(20px);
+
+  position: relative;
+  overflow: hidden;
+}
+
+
+.contact-card-img {
+  width: 60%;
+  margin-top: 50px;
+  display: block;
+  margin-inline: auto;
+  filter: drop-shadow(0 0 15px var(--clr)) drop-shadow(0 0 25px var(--clr));
+  border-radius: 30px;
+}
+
+.contact-card-title {
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+.contact-card-info {
+  color: #acacac;
+  text-align: center;
+}
+
+.contact-card-link {
+  width: 80%;
+  height: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-inline: auto;
+  border-radius: 10px;
+  border: 1px solid var(--clr);
+  color: var(--clr);
+  overflow: hidden;
+  align-items: center;
+  margin-top: 20%;
+  transition: all 0.2s ease-in-out;
+}
+
+.contact-card-link:hover {
+ color: var(--textClr);
+ background-color: var(--clr);
+}
+
+.contact-card-anim{
+  font-size: 100%;
+  transform: translate(1000%);
+  transition: all 0.2s ease;
+}
+
+.contact-card-link:hover .contact-card-anim {
+  transform: translate(100%);
+}
+
+
+
+@media (max-width: 900px) {
+ h1 , .hero-tag{
+  font-size: 50px ;
+ }
+ 
+ .hero-info {
+  font-size: 10px;
+ }
+ 
+ .hero-btn {
+  width: 100px;
+  height: 20px;
+  font-size: 10px;
+ }
+
+ .hero-btn svg {
+  width: 10px;
+ }
+
+ /* -------------------------- */
+
+ .about-card {
+  height: 300px;
+ }
+
+ .about-card-info {
+  padding: 0px;
+  margin: 10px 0;
+ }
+
+ /* ----------------------------------- */
+
+ .contact-box-card {
+  height: 400px;
+ }
+
+ .contact-card-title {
+  font-size: 20px;
+  padding: 0;
+  margin: 20px 0 0 0 ;
+ }
+
+ .contact-card-info {
+  font-size: 10px;
+  padding: 20px 0 0 0;
+ }
+}
+
+@media (max-width: 650px){
+
+ .contact-box-card {
+  height: 250px;
+ }
+
+ .contact-card-img {
+  margin: 0 auto;
+  filter: drop-shadow(0 0 10px var(--clr));
+ }
+
+ .contact-card-title {
+  font-size: 15px;
+ }
+
+ .contact-card-info {
+  font-size: 8px;
+ }
+
+ .contact-card-link {
+  font-size: 10px;
+  margin: 0 auto -100% auto;
+ }
+}
+
+@media (max-width: 600px){
+ .section {
+  padding: 50px 15px;
+ }
+
+ .title-text {
+  font-size: 30px;
+ }
+
+ .title-info {
+  font-size: 10px;
+  padding: 0;
+ }
+
+ .tech-box {
+  flex-wrap: wrap !important;
+  padding: 20px 0;
+ }
+
+ .static-progress {
+  height: 20px;
+  margin: 10px 0;
+ }
+
+ /* ------------------------ */
+
+ .about-card {
+  width: 90%;
+  height: 250px;
+ }
+
+ .about-card-info {
+  font-size: 10px;
+ }
+
+ .about-card-img {
+  height: 35% !important;
+ }
+
+}
+
+@media (max-width: 500px){
+
+  .hero-inner {
+    height: 600px;
+  }
+
+ h1 {
+  margin-top: 100px;
+ }
+
+ .title-text {
+  padding: 30px 0;
+ }
+
+ .contact-boxes {
+  flex-direction: column;
+ }
+
+ .contact-box-card {
+  width: 60%;
+  height: 300px;
+  margin: 20px 0;
+ }
+
+ .section {
+  padding: 150px 0;
+ }
+}
+
+@media (max-width: 450px) {
+  .text {
+    width: 100%;
+    height: 100%;
+  }
+ h1 , .hero-tag {
+  font-size: 30px ;
+ }
+
+ .hero-info {
+  font-size: 5px;
+ }
+
+ .tech-card-title {
+  font-size: 10px;
+ }
+
+ /* ------------------------- */
+
+ .about-card {
+  width: 100%;
+  height: 200px;
+ }
+
+ .about-card-info {
+  font-size: 8px;
+  margin: 5px 0 ;
+ }
+
+/* --------------- */
+
+.contact-card-link {
+  margin-top: 40px;
+}
+
+ 
+}
